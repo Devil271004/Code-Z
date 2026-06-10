@@ -10,7 +10,7 @@ const Footer = () => {
     { icon: Github, href: 'https://github.com', label: 'GitHub' },
     { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
     { icon: Instagram, href: 'https://instagram.com', label: 'Instagram' },
-    { icon: Mail, href: 'mailto:navnitkumarofficial@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:info@code-z.shop', label: 'Email' },
   ]
 
   const quickLinks = [
@@ -77,7 +77,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Contact</h3>
             <div className="space-y-2 text-gray-400">
-              <p>navnitkumarofficial@gmail.com</p>
+              <p>info@code.shop</p>
               <p>+91 9801945472</p>
               <p>Vadodra, Gujrat</p>
             </div>
