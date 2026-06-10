@@ -132,8 +132,8 @@ export default function Contact() {
     {
       icon: Mail,
       title: 'Email Us',
-      detail: 'navnitkumarofficial@gmail.com',
-      href: 'mailto:navnitkumarofficial@gmail.com'
+      detail: 'info@code-z.shop',
+      href: 'mailto:info@code-z.shop'
     },
     {
       icon: Phone,
